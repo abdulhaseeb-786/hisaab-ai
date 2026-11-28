@@ -13,7 +13,7 @@ and every morning tells him the three jobs that save him money.
 [![Backend tests](https://img.shields.io/badge/backend%20tests-205%20passing-0E6B3F)](#tested-not-mocked)
 [![Languages](https://img.shields.io/badge/speaks-Urdu%20%C2%B7%20Roman%20Urdu%20%C2%B7%20English-E8A317)](#speak-it-check-it-its-in-the-books)
 
-**[Live demo]([#](https://hisaab-ai-zeta.vercel.app/))** &nbsp;·&nbsp; **[2-minute video](#)** &nbsp;·&nbsp; **[Pitch deck](pitch/HisaabAI_Pitch.pdf)** &nbsp;·&nbsp; **[Run it locally](#run-it-locally)**
+**[Live demo]([https://hisaab-ai-zeta.vercel.app/])** &nbsp;·&nbsp; **[2-minute video](#)** &nbsp;·&nbsp; **[Pitch deck](pitch/HisaabAI_Pitch.pdf)** &nbsp;·&nbsp; **[Run it locally](#run-it-locally)**
 
 </div>
 
